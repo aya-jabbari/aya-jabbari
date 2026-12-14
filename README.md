@@ -1,6 +1,6 @@
 # Hi, I'm Aya Jabbari
 
-Computer Engineering student at ENSA Fès, currently seeking a PFA internship from June 1, 2026 to July 31, 2026.
+Computer Engineering student at ENSA Fès, currently seeking a PFE internship from January 15, 2027 to July 15, 2027.
 
 ---
 
